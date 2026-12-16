@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-labelledby="name">
+  <title id="name">Android · RU App List</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".35">
+      <stop stop-color="#0b1725"/><stop offset="1" stop-color="#11343c"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1" fill="#87e0d1" opacity=".22"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1040" height="190" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1040" height="190" fill="url(#base)"/>
+    <rect x="630" width="410" height="190" fill="url(#grid)"/>
+    <g fill="none" stroke="#73e8cb" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+      <path d="M56 94l52-26 52 26-52 26z" fill="#73e8cb" fill-opacity=".09"/>
+      <path d="M56 112l52 26 52-26" opacity=".55"/>
+      <path d="M56 76l52-26 52 26-52 26z" fill="#173c44"/>
+      <path d="M98 76l8 6 14-13" stroke="#f4fffc"/>
+    </g>
+    <text x="202" y="115" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="58" letter-spacing="-2" fill="#f3fafb">Android <tspan fill="#7ae7cc">RU</tspan> App List</text>
+    <g transform="translate(857 92) rotate(24)" fill="none" stroke="#79dfc6" stroke-width="6" stroke-linecap="round">
+      <path d="M-104 50v-44a104 104 0 0 1 208 0v67M-87 74V6a87 87 0 0 1 174 0v22m0 22v67" opacity=".25"/>
+      <path d="M-87 -29A94 94 0 0 1 26-84M-70 96V6a70 70 0 0 1 140 0v67M70 94v18" opacity=".5"/>
+      <path d="M-53 40V6a53 53 0 0 1 106 0v115M-53 58v45M-36 106V6a36 36 0 0 1 72 0v40m0 19v41" opacity=".75"/>
+      <path d="M-19 88V6a19 19 0 0 1 38 0v110M0 5v38m0 16v44"/>
+    </g>
+  </g>
+</svg>
