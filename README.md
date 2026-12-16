@@ -2,26 +2,31 @@
 
 Имена пакетов Android и отпечатки SHA-256 их сертификатов подписи. По этим данным можно сверить установленное приложение со списком перед применением правил маршрутизации или фильтрации.
 
-[Скачать последнюю версию](https://github.com/chami-vpn/android-ru-app-list/releases/latest) · [Проверить подпись](VERIFY.md) · [Все выпуски](https://github.com/chami-vpn/android-ru-app-list/releases)
+[Скачать](https://github.com/chami-vpn/android-ru-app-list/releases/latest) · [Проверка](VERIFY.md) · [Выпуски](https://github.com/chami-vpn/android-ru-app-list/releases)
 
 ## Данные
 
-В разделе **Assets** каждого релиза выберите два файла из одного выпуска.
+В разделе **Assets** скачайте оба файла из одного выпуска.
 
-| Файл | Содержимое |
-| --- | --- |
-| `<номер>.tsv` | Один пакет на строку и известные отпечатки его сертификатов |
-| `manifest.json` | Подписанные сведения о версии, размере, количестве пакетов и SHA-256 файла TSV |
+- `<номер>.tsv` содержит имена пакетов и отпечатки сертификатов. Каждая строка соответствует одному пакету.
+- `manifest.json` содержит подписанные сведения о версии каталога, количестве пакетов, размере и SHA-256 файла TSV.
 
-В [версии 1.0.0](https://github.com/chami-vpn/android-ru-app-list/releases/tag/v1.0.0) **728 пакетов** и **750 пар «пакет — отпечаток»**. Скачать [2026121303.tsv](https://github.com/chami-vpn/android-ru-app-list/releases/download/v1.0.0/2026121303.tsv) и [manifest.json](https://github.com/chami-vpn/android-ru-app-list/releases/download/v1.0.0/manifest.json) можно напрямую. Автоматические архивы Source code не содержат этих файлов.
+В [версии 1.0.0](https://github.com/chami-vpn/android-ru-app-list/releases/tag/v1.0.0) **728 пакетов** и **750 пар «пакет — отпечаток»**. Скачать [2026121303.tsv](https://github.com/chami-vpn/android-ru-app-list/releases/download/v1.0.0/2026121303.tsv) и [manifest.json](https://github.com/chami-vpn/android-ru-app-list/releases/download/v1.0.0/manifest.json) можно напрямую. В архивах **Source code** этих файлов нет.
 
 ## Формат TSV
 
 Файл в UTF-8 без заголовка. Имя пакета и список отпечатков разделены табуляцией. Если у пакета несколько известных отпечатков, они разделены пробелами.
 
+<details>
+<summary>Пример строки TSV</summary>
+
 ```text
 aero.pobeda.twa	ed46409ab4b1edc1bda94283ea464a6057181e6bb73fdcee55a7ede4df6bd027
 ```
+
+</details>
+
+## Проверка приложения
 
 1. Найдите точное имя пакета с учётом регистра.
 2. Вычислите SHA-256 от байтов сертификата подписи в формате DER. Приведите результат к 64 строчным шестнадцатеричным символам без двоеточий.
